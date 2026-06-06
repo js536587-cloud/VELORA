@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Velora — Drug-Free Period & Body Relief You Can Wear</title>
+<meta name="description" content="The Velora HeatWrap blends soothing heat and gentle massage to ease period cramps and body tension. Drug-free, cordless, and discreet. Free US & Canada shipping." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F8F2E9;
+    --cream-2:#F1E5D5;
+    --cream-3:#EADBC7;
+    --ink:#2E211C;
+    --ink-soft:#5A4940;
+    --clay:#C2654A;
+    --clay-deep:#A24D38;
+    --blush:#EAC8B6;
+    --blush-soft:#F3DECF;
+    --wine:#56293A;
+    --wine-deep:#41202D;
+    --line:rgba(46,33,28,.12);
+    --shadow-sm:0 2px 10px rgba(46,33,28,.06);
+    --shadow:0 18px 50px -22px rgba(46,33,28,.32);
+    --shadow-lg:0 40px 90px -40px rgba(46,33,28,.45);
+    --r:22px;
+    --maxw:1200px;
+    --serif:"Fraunces",Georgia,serif;
+    --sans:"Hanken Grotesk",-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--sans);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    font-weight:400;
+    overflow-x:hidden;
+    position:relative;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .serif{font-family:var(--serif)}
+  .eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--clay-deep);display:inline-block}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-family:var(--sans);font-weight:600;font-size:1rem;letter-spacing:.01em;padding:1rem 2rem;border-radius:100px;cursor:pointer;border:1.5px solid transparent;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s;text-align:center;white-space:nowrap}
+  .btn-primary{background:var(--clay-deep);color:var(--cream);box-shadow:0 12px 28px -12px rgba(162,77,56,.7)}
+  .btn-primary:hover{background:#8e4230;transform:translateY(-2px);box-shadow:0 18px 36px -14px rgba(162,77,56,.85)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+  .btn-cream{background:var(--cream);color:var(--ink)}
+  .btn-cream:hover{transform:translateY(-2px);box-shadow:0 18px 36px -14px rgba(0,0,0,.35)}
+
+  /* PROMO / URGENCY BAR (honest: live daily shipping cutoff) */
+  .promo-bar{background:var(--clay-deep);color:var(--cream)}
+  .promo-in{display:flex;align-items:center;justify-content:center;gap:1.2rem;padding:.6rem 24px;flex-wrap:wrap;font-size:.84rem;letter-spacing:.02em;text-align:center}
+  .promo-sale{font-weight:700;letter-spacing:.06em}
+  .promo-sep{opacity:.45}
+  .promo-ship{display:inline-flex;align-items:center;gap:.4rem}
+  .promo-ship b{font-variant-numeric:tabular-nums;font-weight:700;background:rgba(248,242,233,.16);padding:.12rem .5rem;border-radius:6px;letter-spacing:.04em}
+  .promo-free{font-weight:600;opacity:.95}
+
+  /* header */
+  header{position:sticky;top:0;z-index:100;background:rgba(248,242,233,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{font-family:var(--serif);font-size:1.75rem;font-weight:500;letter-spacing:.02em}
+  .logo sup{font-size:.5em;font-weight:400;top:-.9em}
+  .nav-links{display:flex;gap:2.2rem;align-items:center}
+  .nav-links a{font-size:.95rem;font-weight:500;position:relative;color:var(--ink-soft);transition:color .2s}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1.5px;background:var(--clay-deep);transition:width .3s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links a:hover::after{width:100%}
+  .nav-right{display:flex;align-items:center;gap:1.4rem}
+  .nav-right a{font-size:.9rem;font-weight:500;color:var(--ink-soft)}
+  .nav-right a:hover{color:var(--ink)}
+  .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:8px}
+  .burger span{width:24px;height:2px;background:var(--ink);transition:.3s}
+  .mobile-menu{display:none;flex-direction:column;gap:.4rem;padding:1rem 24px 1.6rem;border-bottom:1px solid var(--line);background:var(--cream)}
+  .mobile-menu a{padding:.7rem 0;font-size:1.05rem;font-weight:500;border-bottom:1px solid var(--line)}
+  .mobile-menu.open{display:flex}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:clamp(36px,6vw,84px) 0 clamp(48px,7vw,96px)}
+  .hero-copy{max-width:560px}
+  .hero h1{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.02em;font-size:clamp(2.9rem,6.4vw,5rem);margin:.5rem 0 1.3rem}
+  .hero h1 em{font-style:italic;color:var(--clay-deep)}
+  .hero p.lede{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--ink-soft);max-width:480px;margin-bottom:2rem}
+  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .hero-proof{display:flex;align-items:center;gap:.8rem;font-size:.92rem;color:var(--ink-soft);flex-wrap:wrap}
+  .stars{color:var(--clay);letter-spacing:.12em;font-size:1rem}
+  .avatars{display:flex}
+  .avatars span{width:30px;height:30px;border-radius:50%;border:2px solid var(--cream);margin-left:-9px;font-size:.72rem;display:grid;place-items:center;color:#fff;font-weight:600}
+  .avatars span:first-child{margin-left:0}
+  .a1{background:#b5765f}.a2{background:#8a5a6a}.a3{background:#c2654a}.a4{background:#6f4b3e}.a5{background:#9c6850}
+
+  .hero-media{position:relative}
+  .hero-media .glow{position:absolute;inset:-6% -10%;background:radial-gradient(60% 60% at 50% 45%,var(--blush) 0%,rgba(234,200,182,.35) 45%,transparent 72%);filter:blur(6px);z-index:0}
+  .hero-photo{position:relative;z-index:1;border-radius:32px;overflow:hidden;box-shadow:var(--shadow-lg);background:linear-gradient(135deg,var(--blush-soft),var(--blush));aspect-ratio:4/5}
+  .hero-photo img{width:100%;height:100%;object-fit:cover}
+  .sale-flag{position:absolute;z-index:3;top:16px;right:16px;background:var(--clay-deep);color:var(--cream);font-weight:700;font-size:1rem;letter-spacing:.02em;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--shadow);transform:rotate(8deg)}
+  .float-card{position:absolute;z-index:2;background:rgba(248,242,233,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:.85rem 1.1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:500}
+  .float-card.fc1{top:18px;left:-18px}
+  .float-card.fc2{bottom:24px;right:-14px;display:flex;align-items:center;gap:.6rem}
+  .pulse{width:9px;height:9px;border-radius:50%;background:#3fae6f;box-shadow:0 0 0 0 rgba(63,174,111,.5);animation:pulse 2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(63,174,111,0)}100%{box-shadow:0 0 0 0 rgba(63,174,111,0)}}
+
+  /* trust strip */
+  .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--cream-2)}
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+  .trust-item{background:var(--cream-2);padding:1.5rem 1.2rem;display:flex;align-items:center;gap:.8rem;justify-content:center;text-align:left}
+  .trust-item svg{flex:0 0 auto;color:var(--clay-deep)}
+  .trust-item b{display:block;font-size:.95rem;font-weight:600}
+  .trust-item small{font-size:.8rem;color:var(--ink-soft)}
+
+  /* sections */
+  section{position:relative}
+  .pad{padding:clamp(56px,8vw,110px) 0}
+  .center{text-align:center}
+  .sec-head{max-width:640px;margin:0 auto 3rem}
+  .center .sec-head{margin-inline:auto}
+  h2.title{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.05;font-size:clamp(2.1rem,4.4vw,3.4rem);margin:.6rem 0 .9rem}
+  h2.title em{font-style:italic;color:var(--clay-deep)}
+  .sec-head p{color:var(--ink-soft);font-size:1.08rem}
+
+  /* empathy */
+  .empathy{background:var(--cream)}
+  .empathy-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+  .empathy-photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:5/4;background:linear-gradient(135deg,var(--blush-soft),var(--blush))}
+  .empathy-photo img{width:100%;height:100%;object-fit:cover}
+  .empathy h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.1rem);line-height:1.06;letter-spacing:-.015em;margin-bottom:1.2rem}
+  .empathy p{color:var(--ink-soft);font-size:1.08rem;margin-bottom:1rem;max-width:480px}
+
+  /* product spotlight */
+  .spotlight{background:var(--cream-2)}
+  .spot-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+  .spot-media{position:relative}
+  .spot-media .glow{position:absolute;inset:0;background:radial-gradient(55% 55% at 50% 50%,var(--blush) 0%,transparent 70%);filter:blur(10px)}
+  .spot-photo{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:1/1;background:linear-gradient(135deg,var(--blush-soft),var(--blush))}
+  .spot-photo img{width:100%;height:100%;object-fit:cover}
+  .price-row{display:flex;align-items:baseline;gap:.7rem;margin:1.4rem 0 .4rem}
+  .price-now{font-family:var(--serif);font-size:2.4rem;font-weight:500;color:var(--ink)}
+  .price-was{font-size:1.2rem;color:var(--ink-soft);text-decoration:line-through;opacity:.7}
+  .price-save{background:var(--blush);color:var(--clay-deep);font-size:.78rem;font-weight:700;padding:.3rem .7rem;border-radius:100px;letter-spacing:.02em}
+  .sell-fast{display:inline-flex;align-items:center;gap:.45rem;font-size:.86rem;font-weight:600;color:var(--clay-deep);margin:.2rem 0 .3rem}
+  .sell-fast .flame{font-size:.95rem}
+  .ship-note{font-size:.9rem;color:var(--ink-soft);margin-bottom:.2rem}
+  .ship-timer{display:inline-flex;align-items:center;gap:.4rem;font-size:.9rem;color:var(--ink);font-weight:600;margin-bottom:1.4rem}
+  .ship-timer b{font-variant-numeric:tabular-nums;color:var(--clay-deep)}
+  .ship-timer svg{color:var(--clay-deep)}
+  .feature-list{list-style:none;display:grid;gap:.85rem;margin:1.5rem 0 2rem}
+  .feature-list li{display:flex;align-items:center;gap:.8rem;font-size:1.02rem;font-weight:500}
+  .feature-list .ck{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--blush);display:grid;place-items:center;color:var(--clay-deep)}
+  .guarantee-row{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.4rem;font-size:.85rem;color:var(--ink-soft)}
+  .guarantee-row span{display:flex;align-items:center;gap:.4rem}
+
+  /* steps */
+  .steps{background:var(--cream)}
+  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+  .step{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--r);padding:2.4rem 1.8rem;position:relative;transition:transform .3s,box-shadow .3s}
+  .step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .step .num{font-family:var(--serif);font-size:3.4rem;font-weight:300;color:var(--blush);line-height:.8;margin-bottom:1.2rem}
+  .step h3{font-family:var(--serif);font-weight:500;font-size:1.4rem;margin-bottom:.5rem}
+  .step p{color:var(--ink-soft);font-size:.98rem}
+
+  /* shop by relief */
+  .collection{background:var(--cream-2)}
+  .relief-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+  .relief{position:relative;display:block;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;box-shadow:var(--shadow);background:linear-gradient(135deg,var(--blush-soft),var(--blush));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+  .relief:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+  .relief img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .relief:hover img{transform:scale(1.06)}
+  .relief-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(46,33,28,.82) 0%,rgba(46,33,28,.25) 45%,transparent 75%)}
+  .relief-txt{position:absolute;left:0;right:0;bottom:0;padding:1.6rem;color:var(--cream)}
+  .relief-tag{display:inline-block;background:var(--clay-deep);color:var(--cream);font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .6rem;border-radius:100px;margin-bottom:.7rem}
+  .relief-txt h3{font-family:var(--serif);font-weight:500;font-size:1.55rem;line-height:1.05;margin-bottom:.2rem}
+  .relief-txt p{font-size:.92rem;opacity:.85;margin-bottom:.7rem}
+  .relief-go{font-size:.9rem;font-weight:600;display:inline-flex;align-items:center;gap:.35rem;transition:gap .25s}
+  .relief:hover .relief-go{gap:.7rem}
+  .relief-note{color:var(--ink-soft);font-size:.95rem;margin-top:1.8rem;font-style:italic}
+
+  /* banner */
+  .banner{background:var(--wine);color:var(--cream);position:relative;overflow:hidden}
+  .banner::after{content:"";position:absolute;right:-10%;top:-30%;width:55%;height:160%;background:radial-gradient(circle,rgba(194,101,74,.45),transparent 65%);pointer-events:none}
+  .banner-in{padding:clamp(60px,9vw,120px) 0;text-align:center;position:relative;z-index:1}
+  .banner .eyebrow{color:var(--blush)}
+  .banner h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,5.4vw,4.2rem);line-height:1.02;letter-spacing:-.02em;margin:.8rem auto 1.5rem;max-width:760px}
+  .banner h2 em{font-style:italic;color:var(--blush)}
+  .banner p{color:rgba(248,242,233,.78);max-width:520px;margin:0 auto 2rem;font-size:1.1rem}
+
+  /* reviews */
+  .reviews{background:var(--cream)}
+  .rev-top{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-bottom:2.6rem;flex-wrap:wrap}
+  .rev-score{font-family:var(--serif);font-size:3rem;font-weight:500;line-height:1}
+  .rev-meta .stars{font-size:1.3rem}
+  .rev-meta small{display:block;color:var(--ink-soft);font-size:.88rem;margin-top:.2rem}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+  .rev{background:var(--cream-2);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem}
+  .rev .stars{font-size:.95rem;margin-bottom:.9rem}
+  .rev p{font-size:1rem;margin-bottom:1.3rem}
+  .rev .who{display:flex;align-items:center;gap:.7rem}
+  .rev .who .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:600;font-size:.85rem}
+  .rev .who b{font-size:.92rem;display:block}
+  .rev .who small{font-size:.75rem;color:var(--clay-deep);font-weight:600}
+
+  /* faq */
+  .faq{background:var(--cream-2)}
+  .faq-list{max-width:760px;margin:0 auto}
+  details{border-bottom:1px solid var(--line)}
+  summary{list-style:none;cursor:pointer;padding:1.4rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:var(--serif);font-size:1.2rem;font-weight:500}
+  summary::-webkit-details-marker{display:none}
+  summary .ic{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;transition:.3s;font-size:1.1rem}
+  details[open] summary .ic{background:var(--ink);color:var(--cream);transform:rotate(45deg)}
+  details .ans{padding:0 0 1.4rem;color:var(--ink-soft);font-size:1.02rem;max-width:640px}
+
+  /* email */
+  .email{background:var(--ink);color:var(--cream);text-align:center}
+  .email-in{padding:clamp(56px,8vw,100px) 0;max-width:560px;margin:0 auto}
+  .email .eyebrow{color:var(--blush)}
+  .email h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.5vw,3.2rem);margin:.6rem 0 .8rem;line-height:1.05}
+  .email p{color:rgba(248,242,233,.72);margin-bottom:2rem}
+  .email-form{display:flex;gap:.6rem;max-width:440px;margin:0 auto;flex-wrap:wrap}
+  .email-form input{flex:1;min-width:200px;padding:1rem 1.3rem;border-radius:100px;border:1.5px solid rgba(248,242,233,.25);background:rgba(248,242,233,.06);color:var(--cream);font-family:var(--sans);font-size:1rem}
+  .email-form input::placeholder{color:rgba(248,242,233,.5)}
+  .email-form input:focus{outline:none;border-color:var(--blush)}
+  .email-msg{margin-top:1rem;color:var(--blush);font-weight:500;min-height:1.4rem}
+
+  /* footer */
+  footer{background:var(--cream);border-top:1px solid var(--line);padding:clamp(48px,6vw,72px) 0 0}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2.4rem;padding-bottom:3rem}
+  .foot-brand .logo{margin-bottom:1rem}
+  .foot-brand p{color:var(--ink-soft);font-size:.95rem;max-width:300px}
+  .foot-col h4{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:1.1rem;font-weight:700}
+  .foot-col a{display:block;color:var(--ink-soft);font-size:.95rem;padding:.32rem 0;transition:color .2s}
+  .foot-col a:hover{color:var(--clay-deep)}
+  .foot-col .muted{color:var(--ink-soft);font-size:.9rem;padding:.32rem 0}
+  .foot-bottom{border-top:1px solid var(--line);padding:1.5rem 0;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:var(--ink-soft)}
+  .pay{display:flex;gap:.5rem;align-items:center}
+  .pay span{font-size:.7rem;font-weight:700;letter-spacing:.03em;background:var(--cream-2);border:1px solid var(--line);padding:.3rem .55rem;border-radius:6px;color:var(--ink-soft)}
+
+  /* sticky mobile cta */
+  .sticky-buy{position:fixed;left:0;right:0;bottom:0;z-index:200;background:rgba(248,242,233,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:.7rem 16px;display:none;align-items:center;justify-content:space-between;gap:1rem;transform:translateY(120%);transition:transform .4s cubic-bezier(.2,.8,.2,1);box-shadow:0 -10px 30px -16px rgba(46,33,28,.4)}
+  .sticky-buy.show{transform:translateY(0)}
+  .sticky-buy .sb-info b{font-family:var(--serif);font-size:1.2rem}
+  .sticky-buy .sb-info small{display:block;font-size:.72rem;color:var(--clay-deep);font-weight:600}
+  .sticky-buy .btn{padding:.85rem 1.6rem;flex:0 0 auto}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* responsive */
+  @media(max-width:940px){
+    .nav-links{display:none}
+    .burger{display:flex}
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero-media{max-width:440px;margin:0 auto;width:100%}
+    .empathy-grid,.spot-grid{grid-template-columns:1fr}
+    .empathy-photo{order:-1}
+    .trust-grid{grid-template-columns:repeat(2,1fr)}
+    .steps-grid,.relief-grid,.rev-grid{grid-template-columns:1fr}
+    .relief{aspect-ratio:16/10}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:2rem}
+    .sticky-buy{display:flex}
+    body{padding-bottom:72px}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 18px}
+    .promo-in{gap:.5rem;font-size:.76rem}
+    .promo-free{display:none}
+    .hero-cta{flex-direction:column;align-items:stretch}
+    .hero-cta .btn{width:100%}
+    .float-card.fc1{left:0}.float-card.fc2{right:0}
+    .foot-grid{grid-template-columns:1fr}
+    .trust-grid{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- PROMO + LIVE SHIPPING-CUTOFF URGENCY BAR (honest, resets daily) -->
+<div class="promo-bar">
+  <div class="wrap promo-in">
+    <span class="promo-sale">✦ SPRING COMFORT SALE · 48% OFF</span>
+    <span class="promo-sep">|</span>
+    <span class="promo-ship">⏱ Order within <b data-ship-timer>—</b> <span data-ship-msg></span></span>
+    <span class="promo-sep">|</span>
+    <span class="promo-free">Free US &amp; Canada shipping</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Velora<sup>™</sup></a>
+    <nav class="nav-links">
+      <a href="https://shopveloraessentials.com/collections/all">Shop</a>
+      <a href="#spotlight">The HeatWrap</a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a href="https://shopveloraessentials.com/customer_authentication/redirect">Log in</a>
+      <a href="https://shopveloraessentials.com/cart" aria-label="Cart">Cart (0)</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="https://shopveloraessentials.com/collections/all">Shop</a>
+    <a href="#spotlight">The HeatWrap</a>
+    <a href="#how">How it works</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://shopveloraessentials.com/pages/contact">Contact</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">Drug-free period &amp; body relief</span>
+      <h1 class="reveal d1">Relief you can <em>wear,</em><br>anywhere.</h1>
+      <p class="lede reveal d2">The Velora HeatWrap blends soothing heat with gentle massage to calm period cramps and body tension — no pills, no bulky pads. Just warmth that goes where you go.</p>
+      <div class="hero-cta reveal d3">
+        <a href="https://shopveloraessentials.com/products/velora-instant-heatwrap" class="btn btn-primary">Shop the HeatWrap — $32.99</a>
+        <a href="https://shopveloraessentials.com/collections/all" class="btn btn-ghost">Explore the collection</a>
+      </div>
+      <div class="hero-proof reveal d3">
+        <div class="avatars" aria-hidden="true">
+          <span class="a1">J</span><span class="a2">S</span><span class="a3">M</span><span class="a4">A</span><span class="a5">L</span>
+        </div>
+        <span class="stars">★★★★★</span>
+        <span>Loved by 800+ customers</span>
+      </div>
+    </div>
+    <div class="hero-media reveal d2">
+      <div class="glow"></div>
+      <div class="hero-photo">
+        <img src="https://shopveloraessentials.com/cdn/shop/files/5131872-699fd63a7b675c9119fa80bb-2246d360-d0f5-477a-a275-fd54a099d85c.jpg?v=1772088471&amp;width=900" alt="Velora HeatWrap worn around the waist for soothing period cramp relief" />
+        <div class="sale-flag">−48%</div>
+      </div>
+      <div class="float-card fc1">3 adjustable heat levels</div>
+      <div class="float-card fc2"><span class="pulse"></span>Warms in seconds</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17.5" cy="17" r="1.8"/></svg>
+        <div><b>Free shipping</b><small>US &amp; Canada</small></div>
+      </div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <div><b>30-day guarantee</b><small>Money back</small></div>
+      </div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg>
+        <div><b>Cordless</b><small>USB rechargeable</small></div>
+      </div>
+      <div class="trust-item">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+        <div><b>Secure checkout</b><small>100% protected</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMPATHY -->
+<section class="empathy pad">
+  <div class="wrap empathy-grid">
+    <div class="reveal">
+      <span class="eyebrow">Real relief for real women</span>
+      <h2 class="serif">Cramps shouldn't get to run your day.</h2>
+      <p>Pills wear off. Hot water bottles keep you stuck on the couch. Velora was made for the days you still have to show up — at work, on the commute, mid-errand — and want relief that comes with you.</p>
+      <p>Targeted infrared warmth relaxes the muscles behind menstrual and abdominal pain, while gentle massage eases the tension. Slip it on under your clothes and keep moving.</p>
+      <a href="#spotlight" class="btn btn-ghost" style="margin-top:.6rem">See how it works</a>
+    </div>
+    <div class="empathy-photo reveal d1">
+      <img loading="lazy" src="https://shopveloraessentials.com/cdn/shop/files/IMG_5581.jpg?v=1772850092&amp;width=1000" alt="Woman comfortably wearing the Velora HeatWrap" />
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT SPOTLIGHT -->
+<section class="spotlight pad" id="spotlight">
+  <div class="wrap spot-grid">
+    <div class="spot-media reveal">
+      <div class="glow"></div>
+      <div class="spot-photo">
+        <img loading="lazy" src="https://shopveloraessentials.com/cdn/shop/files/5131872-699fd63a7b675c9119fa80bb-8d0ace81-1785-41f7-860f-83ba2d076800.jpg?v=1772088471&amp;width=800" alt="Velora HeatWrap heating and massage belt" />
+      </div>
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">The hero product</span>
+      <h2 class="title">Velora <em>HeatWrap™</em></h2>
+      <p style="color:var(--ink-soft);font-size:1.08rem">Soothing heat and gentle massage in one cordless, discreet wrap — built for relief that fits your day.</p>
+      <div class="price-row">
+        <span class="price-now">$32.99</span>
+        <span class="price-was">$62.99</span>
+        <span class="price-save">Save 48%</span>
+      </div>
+      <span class="sell-fast"><span class="flame">🔥</span> Selling fast — 800+ already shipped</span>
+      <p class="ship-note">Free shipping to the US &amp; Canada</p>
+      <div class="ship-timer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>
+        Order within <b data-ship-timer>—</b>&nbsp;<span data-ship-msg></span>
+      </div>
+      <ul class="feature-list">
+        <li><span class="ck">✓</span> 3 adjustable heat levels for gentle to deep warmth</li>
+        <li><span class="ck">✓</span> Built-in massage to relax abdominal muscles</li>
+        <li><span class="ck">✓</span> Cordless &amp; USB rechargeable — hours per charge</li>
+        <li><span class="ck">✓</span> Slim and discreet under any outfit</li>
+        <li><span class="ck">✓</span> Soft, washable fabric cover</li>
+      </ul>
+      <a href="https://shopveloraessentials.com/products/velora-instant-heatwrap" class="btn btn-primary" style="width:100%;max-width:340px">Add to cart — $32.99</a>
+      <div class="guarantee-row">
+        <span>✓ 30-day money-back guarantee</span>
+        <span>✓ Secure checkout</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="steps pad" id="how">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Simple relief</span>
+      <h2 class="title">Comfort in <em>three steps</em></h2>
+      <p>No setup, no waiting. Relief whenever you need it.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step reveal">
+        <div class="num">01</div>
+        <h3>Strap it on</h3>
+        <p>Wrap the HeatWrap comfortably around your waist or lower back — it sits flat and stays put.</p>
+      </div>
+      <div class="step reveal d1">
+        <div class="num">02</div>
+        <h3>Choose your heat</h3>
+        <p>Tap to your preferred level. Add gentle massage for extra relief whenever you like.</p>
+      </div>
+      <div class="step reveal d2">
+        <div class="num">03</div>
+        <h3>Feel the relief</h3>
+        <p>Soothing warmth goes to work in seconds — at home, at your desk, or on the move.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP BY RELIEF (curated cross-sell, one audience) -->
+<section class="collection pad" id="shop">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Find your relief</span>
+      <h2 class="title">Shop by <em>where it hurts</em></h2>
+      <p>Targeted, drug-free relief for the places everyday life leaves you aching.</p>
+    </div>
+    <!-- NOTE: repoint each tile to a real Shopify collection (e.g. /collections/cramps-core) once created. -->
+    <div class="relief-grid">
+      <a class="relief reveal" href="https://shopveloraessentials.com/products/velora-instant-heatwrap">
+        <img loading="lazy" src="https://shopveloraessentials.com/cdn/shop/files/5131872-699fd63a7b675c9119fa80bb-8d0ace81-1785-41f7-860f-83ba2d076800.jpg?v=1772088471&amp;width=700" alt="Velora HeatWrap for period and abdominal relief" />
+        <div class="relief-scrim"></div>
+        <div class="relief-txt">
+          <span class="relief-tag">Bestseller</span>
+          <h3>Cramps &amp; Core</h3>
+          <p>Period &amp; abdominal relief · from $32.99</p>
+          <span class="relief-go">Shop now →</span>
+        </div>
+      </a>
+      <a class="relief reveal d1" href="https://shopveloraessentials.com/collections/all">
+        <img loading="lazy" src="https://shopveloraessentials.com/cdn/shop/files/IMG_5875.png?v=1777150234&amp;width=700" alt="Velora Crown Care smart scalp revitalizer" />
+        <div class="relief-scrim"></div>
+        <div class="relief-txt">
+          <h3>Head &amp; Scalp</h3>
+          <p>Tension relief &amp; relaxation · from $32.99</p>
+          <span class="relief-go">Shop now →</span>
+        </div>
+      </a>
+      <a class="relief reveal d2" href="https://shopveloraessentials.com/collections/all">
+        <img loading="lazy" src="https://shopveloraessentials.com/cdn/shop/files/38e0c581dfbac6c02081a9837c24e935.jpg?v=1772720747&amp;width=700" alt="Velora Soul Soothe comfort companion for restful nights" />
+        <div class="relief-scrim"></div>
+        <div class="relief-txt">
+          <h3>Sleep &amp; Calm</h3>
+          <p>Wind down &amp; rest easier · from $20.99</p>
+          <span class="relief-go">Shop now →</span>
+        </div>
+      </a>
+    </div>
+    <p class="relief-note center">More relief on the way — back &amp; posture, neck &amp; shoulders, and tired feet coming soon.</p>
+    <div class="center" style="margin-top:1.6rem">
+      <a href="https://shopveloraessentials.com/collections/all" class="btn btn-ghost">View all products</a>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="banner">
+  <div class="wrap banner-in reveal">
+    <span class="eyebrow">For women on the go</span>
+    <h2>Relief you can wear. <em>Anywhere.</em></h2>
+    <p>Drug-free period and body relief, designed to keep up with your day instead of pausing it.</p>
+    <a href="https://shopveloraessentials.com/products/velora-instant-heatwrap" class="btn btn-cream">Shop the HeatWrap</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews pad" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">What women are saying</span>
+      <h2 class="title">Comfort, <em>reviewed</em></h2>
+    </div>
+    <div class="rev-top reveal">
+      <div class="rev-score">4.9</div>
+      <div class="rev-meta">
+        <span class="stars">★★★★★</span>
+        <small>Based on verified customer reviews</small>
+      </div>
+    </div>
+    <!-- ⚠️ PLACEHOLDER REVIEWS — replace with REAL verified reviews from a Shopify app
+         (Judge.me, Loox, or Shopify Product Reviews). Do not publish these as genuine. -->
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <span class="stars">★★★★★</span>
+        <p>"Honestly didn't expect much, but the heat kicks in fast and the massage really helps on my worst days. I wear it under a hoodie at work and no one can tell."</p>
+        <div class="who"><span class="av" style="background:#b5765f">SR</span><div><b>[ Replace — real review ]</b><small>Verified customer</small></div></div>
+      </div>
+      <div class="rev reveal d1">
+        <span class="stars">★★★★★</span>
+        <p>"So much better than a hot water bottle because I can actually move around. Battery easily lasts me through an afternoon. This is my new period essential."</p>
+        <div class="who"><span class="av" style="background:#8a5a6a">MK</span><div><b>[ Replace — real review ]</b><small>Verified customer</small></div></div>
+      </div>
+      <div class="rev reveal d2">
+        <span class="stars">★★★★☆</span>
+        <p>"Heats up quickly and the fabric is really soft. Took me a day to find my favourite heat level, but now I use it for lower-back tension too."</p>
+        <div class="who"><span class="av" style="background:#9c6850">AL</span><div><b>[ Replace — real review ]</b><small>Verified customer</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq pad" id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Good to know</span>
+      <h2 class="title">Questions, <em>answered</em></h2>
+    </div>
+    <div class="faq-list reveal">
+      <details open>
+        <summary>Does it get very hot?<span class="ic">+</span></summary>
+        <div class="ans">The HeatWrap has three adjustable heat levels designed for safe, comfortable warmth — so you can dial it from gentle to deep depending on the day.</div>
+      </details>
+      <details>
+        <summary>How long does the battery last?<span class="ic">+</span></summary>
+        <div class="ans">It runs for hours on a single USB charge, depending on the heat level you use. Recharge it like you would your phone.</div>
+      </details>
+      <details>
+        <summary>Can I wear it outside the house?<span class="ic">+</span></summary>
+        <div class="ans">Yes — it's slim and discreet under clothing, and cordless, so you can wear it at your desk, on the commute, or running errands.</div>
+      </details>
+      <details>
+        <summary>Is the fabric washable?<span class="ic">+</span></summary>
+        <div class="ans">The outer fabric cover is removable and washable to keep it fresh between uses.</div>
+      </details>
+      <details>
+        <summary>What's your return policy?<span class="ic">+</span></summary>
+        <div class="ans">Every order is backed by a 30-day money-back guarantee. If it isn't the relief you hoped for, reach out and we'll make it right.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- EMAIL CAPTURE -->
+<section class="email">
+  <div class="wrap email-in reveal">
+    <span class="eyebrow">Join the community</span>
+    <h2 class="serif">Get 10% off your first order</h2>
+    <p>Subscribe for early access, comfort tips, and exclusive offers — straight to your inbox.</p>
+    <div class="email-form">
+      <input type="email" id="emailInput" placeholder="Enter your email" aria-label="Email address" />
+      <button class="btn btn-cream" id="emailBtn">Get my discount</button>
+    </div>
+    <div class="email-msg" id="emailMsg" role="status"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">Velora<sup>™</sup></div>
+        <p>Real relief for real women. Velora's drug-free wellness devices help you manage period pain, body tension, and daily discomfort — so you can keep showing up, every single day.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Shop</h4>
+        <a href="https://shopveloraessentials.com/collections/all">All products</a>
+        <a href="https://shopveloraessentials.com/products/velora-instant-heatwrap">Velora HeatWrap™</a>
+        <a href="https://shopveloraessentials.com/collections/all">Bestsellers</a>
+        <a href="https://shopveloraessentials.com/pages/about-us">About us</a>
+      </div>
+      <div class="foot-col">
+        <h4>Support</h4>
+        <a href="https://shopveloraessentials.com/policies/shipping-policy">Shipping policy</a>
+        <a href="https://shopveloraessentials.com/policies/refund-policy">Returns &amp; refunds</a>
+        <a href="https://shopveloraessentials.com/pages/faq">FAQ</a>
+        <a href="https://shopveloraessentials.com/policies/privacy-policy">Privacy policy</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:Support@veloraessentials.com">Support@veloraessentials.com</a>
+        <span class="muted">Mon–Fri, 9am–5pm EST</span>
+        <a href="https://shopveloraessentials.com/pages/contact">Contact form</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Velora. All rights reserved.</span>
+      <div class="pay"><span>VISA</span><span>MC</span><span>AMEX</span><span>PayPal</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="sticky-buy" id="stickyBuy">
+  <div class="sb-info"><b>$32.99</b><small>48% off · free shipping</small></div>
+  <a href="https://shopveloraessentials.com/products/velora-instant-heatwrap" class="btn btn-primary">Add to cart</a>
+</div>
+
+<script>
+  // mobile menu
+  var burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=mm.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open);
+  });
+  mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mm.classList.remove('open');});});
+
+  // scroll reveals
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+
+  // sticky buy bar on scroll past hero
+  var sticky=document.getElementById('stickyBuy'),hero=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    var past=window.scrollY>(hero.offsetHeight*0.85);
+    var nearFoot=(window.innerHeight+window.scrollY)>(document.body.offsetHeight-260);
+    if(past&&!nearFoot){sticky.classList.add('show');}else{sticky.classList.remove('show');}
+  },{passive:true});
+
+  // HONEST URGENCY: live daily shipping-cutoff countdown.
+  // Set CUTOFF_HOUR to your real dispatch cutoff (24h local time). 17 = 5pm.
+  (function(){
+    var CUTOFF_HOUR=17;
+    var tEls=document.querySelectorAll('[data-ship-timer]');
+    var mEls=document.querySelectorAll('[data-ship-msg]');
+    function pad(n){return n<10?'0'+n:''+n;}
+    function tick(){
+      var now=new Date();
+      var cutoff=new Date(now); cutoff.setHours(CUTOFF_HOUR,0,0,0);
+      if(now<cutoff){
+        var d=cutoff-now, h=Math.floor(d/3.6e6), m=Math.floor(d%3.6e6/6e4), s=Math.floor(d%6e4/1000);
+        var txt=(h>0?h+'h ':'')+pad(m)+'m '+pad(s)+'s';
+        tEls.forEach(function(e){e.textContent=txt;});
+        mEls.forEach(function(e){e.textContent='to ship today';});
+      } else {
+        tEls.forEach(function(e){e.style.display='none';});
+        mEls.forEach(function(e){e.textContent='Order now — ships next business day';});
+      }
+    }
+    tick(); setInterval(tick,1000);
+  })();
+
+  // email capture (front-end demo — connect to Shopify/Klaviyo to actually store)
+  var eb=document.getElementById('emailBtn'),ei=document.getElementById('emailInput'),em=document.getElementById('emailMsg');
+  eb.addEventListener('click',function(){
+    var v=(ei.value||'').trim();
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      em.textContent='✓ You\'re in! Check your inbox for your 10% code.';
+      ei.value='';
+    } else {
+      em.textContent='Please enter a valid email address.';
+    }
+  });
+  ei.addEventListener('keydown',function(e){if(e.key==='Enter')eb.click();});
+</script>
+</body>
+</html>
